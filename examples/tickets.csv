@@ -1,0 +1,5 @@
+ticket_id,priority,event,timestamp
+DEMO-101,urgent,responded,2026-01-15T10:10:00Z
+DEMO-101,urgent,opened,2026-01-15T10:00:00Z
+DEMO-102,high,opened,2026-01-15T08:30:00Z
+DEMO-101,urgent,resolved,2026-01-15T10:53:00Z
